@@ -4,6 +4,7 @@
 Reads payments.jsonl and works out how much money we actually collected.
 Run:  python3 reconcile.py
 """
+import utils.session
 import json
 
 total = 0.0
